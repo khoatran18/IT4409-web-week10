@@ -147,11 +147,10 @@
   <div id="root"></div>
 
   <script type="text/babel">
-      // Đổi URL Render bên dưới sau khi deploy backend
       const API_BASE =
         location.hostname === "localhost" || location.hostname === "127.0.0.1"
           ? "http://localhost:3001"
-          : "https://IT4409-web-week10.onrender.com";
+          : "https://it4409-web-week10.onrender.com";
     function SearchBar({ value, onChange }) {
       // Giá trị đang gõ trong ô input
       const [searchInput, setSearchInput] = React.useState(value);
